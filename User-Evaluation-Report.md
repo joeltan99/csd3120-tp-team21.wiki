@@ -1,6 +1,20 @@
 ### Introduction
 The user evaluation report aims to evaluate the user experience of our immersive chemistry lesson using Oculus Quest 2. Our [survey](https://docs.google.com/forms/d/e/1FAIpQLSdWmpe3WUZSZ2Pq7WrTuQwk2DumoD76zLfzATyK0hZwMXa4eQ/viewform?usp=sf_link) is split into 2 sections — Flow State Scale and Virtual Reality Sickness. The evaluation was conducted with a [sample of 23 users](https://github.com/joeltan99/csd3120-tp-team21/tree/main/UserEvaluation) who were asked to complete the chemistry lesson using Oculus Quest 2 and provide feedback on their experience.
 
+---
+
+### The VR Application 
+Our application simulates a Chemistry lab, where the users are able to learn about the different Chemistry equations and reactions. Users can navigate around the scene through teleportation and interact with objects by using either hand gestures or controllers. 
+
+The application has:
+>- A video to teach the users before starting the quiz
+>- Quizzes that have 3D audio to inform the player whether they picked the correct choice or not. To pick one of the choices, the poke gesture is used
+>- Canvas that allows users to use the pen in the environment to jot down what they had learned from the video
+>- 3D audio to indicate whether players are facing the correct direction
+>- Having affordances to indicate which molecules to select and combine together
+>- Users can move around the environment by teleporting using indicative blue rays from the controllers 
+
+With these features, we chose to find out whether the application was immersive for new users, by checking for their autotelic experience and attentiveness.
 
 ---
 
@@ -32,9 +46,18 @@ This section of the survey checks the sickness level of the user when experienci
 
 ### Results
 
-The results of the evaluation showed that users had a positive experience with the immersive chemistry lesson using Oculus Quest 2. Most users felt that they were fully immersed in the chemistry lesson and that it was easy to complete the lesson without distractions based on the Flow State Scale with a percentage of only 17.4% of them feeling distracted. 56.5% of the users also felt the movements using Oculus Quest 2 felt natural and that they did not have to consciously think about their actions. Majority of the users also felt that the immersive chemistry lesson was rewarding and effortless.
+The results of the evaluation showed that users had a positive experience with the immersive chemistry lesson using Oculus Quest 2. Most users felt that they were fully immersed in the chemistry lesson and that it was easy to complete the lesson without distractions based on the Flow State Scale with a percentage of only 17.4% of them feeling distracted. 56.5% of the users also felt the movements using Oculus Quest 2 felt natural and that they did not have to consciously think about their actions. The majority of the users also felt that the immersive chemistry lesson was rewarding and effortless.
 
 However, we do have the majority of the users reporting to have felt mild to moderate discomfort and nausea during the experience based on the Virtual Reality Sickness Scale, with a percentage of 52.2%. We checked for any discomforts such as motion sickness, eye strain or headaches while the users were using the Oculus Quest 2. 39.1% of the users stated that they felt some form of motion sickness while 47.8% of users had some form of eye strain and headaches. We also checked whether users had any form of disorientation or confusion as they navigated through the scene, with 69.6% of users having none. We also have an average of 78.3% of users still having good spatial awareness.
+
+---
+
+### Improvements
+We can implement smoother locomotion. Teleportation can cause discomfort for some users as it can be abrupt. An improvement for this would be to implement walking-in-place(WIP) and give users the ability to walk and move freely in the virtual environment. To be more inclusive for people with disabilities, we can also allow users the ability to choose their preferred locomotion method between WIP and teleportation.
+
+Another room for improvement is to create a more realistic teaching environment to improve immersion. The application was designed to teach users more about the different reactions in Chemistry, and a more realistic environment will allow the users to feel truly present in the virtual environment. As such, it would also increase the Extent of World Knowledge (EWK).
+
+Adding extra haptic feedback such as adding vibrations to the hand controllers when the molecules combine using hand gestures will also enhance the sense of immersion. 
 
 ---
 
