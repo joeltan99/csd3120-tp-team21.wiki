@@ -1,5 +1,5 @@
 ### Introduction
-The user evaluation report aims to evaluate the user experience of our immersive chemistry lesson using Oculus Quest 2. Our [survey](https://forms.gle/JFDCm2FXi8hQbMgX9) is split into 2 sections — Flow State Scale and Virtual Reality Sickness. The evaluation was conducted with a [sample of 23 users](https://github.com/joeltan99/csd3120-tp-team21/tree/main/UserEvaluation) who were asked to complete the chemistry lesson using Oculus Quest 2 and provide feedback on their experience.
+The user evaluation report aims to evaluate the user experience of our immersive chemistry lesson using Oculus Quest 2. Our [survey](https://docs.google.com/forms/d/e/1FAIpQLSdWmpe3WUZSZ2Pq7WrTuQwk2DumoD76zLfzATyK0hZwMXa4eQ/viewform?usp=sf_link) is split into 2 sections — Flow State Scale and Virtual Reality Sickness. The evaluation was conducted with a [sample of 23 users](https://github.com/joeltan99/csd3120-tp-team21/tree/main/UserEvaluation) who were asked to complete the chemistry lesson using Oculus Quest 2 and provide feedback on their experience.
 
 
 ---
