@@ -1,5 +1,6 @@
-### Abstract
-The purpose of our questionnaire is to evaluate the users on how immersed and well they felt when using our VR application using the Oculus Quest 2. As such, our [survey](https://forms.gle/JFDCm2FXi8hQbMgX9) is split into 2 sections — Flow State Scale and Virtual Reality Sickness. 
+### Introduction
+The user evaluation report aims to evaluate the user experience of our immersive chemistry lesson using Oculus Quest 2. Our [survey](https://forms.gle/JFDCm2FXi8hQbMgX9) is split into 2 sections — Flow State Scale and Virtual Reality Sickness. The evaluation was conducted with a sample of 23 users who were asked to complete the chemistry lesson using Oculus Quest 2 and provide feedback on their experience.
+
 
 ---
 
@@ -38,4 +39,8 @@ However, we do have the majority of the users reporting to have felt mild to mod
 ---
 
 ### Conclusion
-Based on the results of the evaluation, we would need to further improve on the usability of the VR application to reduce Virtual Reality Sickness since there were still a large percentage of the users that experienced mild to moderate discomfort and nausea.
+Based on the results of the evaluation, it can be concluded that immersive chemistry lesson using Oculus Quest 2 was generally well-received by users. The majority of users reported feeling fully immersed in the lesson and found it to be a rewarding and effortless experience. Additionally, the natural movement of the device was well-received by users and helped them complete the lesson without distractions. 
+
+However, it should be noted that a significant portion of users experienced discomfort and nausea while using the Oculus Quest 2. This discomfort was primarily in the form of motion sickness and eye strain/headaches, which is a common issue with virtual reality experiences. 
+
+Overall, the positive feedback regarding the immersive chemistry lesson suggests that virtual reality could be an effective tool for teaching and learning in various subjects. However, the issue of discomfort and nausea must be addressed before it can be widely implemented as an educational tool. Further research is needed to identify ways to reduce discomfort and increase comfort while using virtual reality devices such as Oculus Quest 2.
